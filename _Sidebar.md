@@ -1,6 +1,6 @@
 ### gotaskr
+* **[[Home]]**
 * **Information**
-  * [[Home]]
   * [[Arguments]]
   * [[Dependencies]]
   * [[Errors]]
