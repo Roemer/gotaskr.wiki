@@ -1,4 +1,5 @@
-Tasks can have other tasks as dependencies. So if a dependency is defined, this dependency is run before the actual task. gotaskr makes sure that each task is only run once, even if it is defined in multiple other tasks.
+# Dependencies
+Tasks can have other tasks as dependencies. So if a dependency is defined, this dependency is run before the actual task. gotaskr makes sure that each task is only run once, even if it is defined in multiple other tasks. To define a depencency, use the `DependsOn` while registering a task.
 
 A simple example would be `Build` -> `Test` -> `Deploy`
 
@@ -16,4 +17,13 @@ _Sidenote1_: If each task has dependencies defined as above, then `Deploy` would
 _Sidenote2_: `goext.Noop` is a special constant which represends a no-operation function that can be used for tasks without own logic.
 ```go
 gotaskr.Task("Full-Build", goext.Noop).DependsOn("Build", "Test", "Deploy")
+```
+
+# Reverse Dependencies
+A reverse dependency can be defined with the `DependeeOf` method while registering a task.
+
+Example:
+```go
+gotaskr.Task("Build", buildFunc).DependeeOf("Test")
+gotaskr.Task("Test", testFunc)
 ```
