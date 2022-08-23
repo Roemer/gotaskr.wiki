@@ -27,3 +27,24 @@ Example:
 gotaskr.Task("Build", buildFunc).DependeeOf("Test")
 gotaskr.Task("Test", testFunc)
 ```
+
+# Followup Dependencies
+Sometimes a task should start another task after it is finished. This can be defined with `Then` while registering or with `gotaskr.AddFollowupTask` while running a task.
+
+Examples:
+```go
+// With "Then"
+gotaskr.Task("Build", buildFunc).Then("UploadBuildLog")
+gotaskr.Task("UploadBuildLog", uploadFunc)
+
+// With "AddFollowupTask"
+gotaskr.Task("Build", func() error {
+    err := buildFunc
+    if err != nil {
+        gotaskr.AddFollowupTask("UploadBuildLog")
+    }
+    return err
+)
+gotaskr.Task("UploadBuildLog", uploadFunc)
+```
+
