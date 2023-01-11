@@ -6,5 +6,6 @@
   * [[Errors]]
   * [[Lifetime Methods]]
   * [[Logging]]
+  * [[Time Measuring]]
 * **Quick Guide**
 * **Tools**
