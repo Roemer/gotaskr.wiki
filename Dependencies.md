@@ -48,3 +48,12 @@ gotaskr.Task("Build", func() error {
 gotaskr.Task("UploadBuildLog", uploadFunc)
 ```
 
+# Running tasks exclusively
+Sometimes it is needed to run a task without its dependencies or dependees.
+For this, the `exclusive` argument can be passed.
+Example:
+```bash
+go run . --target Test -e
+# or
+go run . --target Test --exclusive
+```
