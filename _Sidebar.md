@@ -12,3 +12,5 @@
 * **Quick Guide**
 * **[[Tools]]**
   * [[Cypress|tool-cypress]]
+  * [[Mvn|tool-mvn]]
+  * [[Npm|tool-npm]]
