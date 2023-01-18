@@ -11,3 +11,4 @@
   * [[Go Extensions]]
 * **Quick Guide**
 * **[[Tools]]**
+  * [[Cypress|tool-cypress]]
