@@ -7,5 +7,7 @@
   * [[Lifetime Methods]]
   * [[Logging]]
   * [[Time Measuring]]
+  * [[Execution Runner]]
+  * [[Go Extensions]]
 * **Quick Guide**
 * **Tools**
