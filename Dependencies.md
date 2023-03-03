@@ -50,7 +50,7 @@ gotaskr.Task("UploadBuildLog", uploadFunc)
 
 # Running tasks exclusively
 Sometimes it is needed to run a task without its dependencies or dependees.
-For this, the `exclusive` argument can be passed.
+For this, the `exclusive` argument can be passed. This makes sure that only the given target is run without and dependencies before or after.
 Example:
 ```bash
 go run . --target Test -e
