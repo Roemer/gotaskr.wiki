@@ -5,6 +5,7 @@
   * [[Dependencies]]
   * [[Errors]]
   * [[Lifetime Methods]]
+  * [[Default Task]]
   * [[Logging]]
   * [[Time Measuring]]
   * [[Execution Runner]]
